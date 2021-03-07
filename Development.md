@@ -35,6 +35,16 @@ Here is a sample debugging file
 
 ## Usage
 
+Compile the TypeScript into JavaScript.
+
+```shell
+# Compile the project
+npm run compile
+
+# Or we can launch a watching process to do continuous compilation
+npm run watch
+```
+
 Press `F5` to enter debugging mode. It will open another VS Code instance
 as extension development host. In that VS Code instance, open a project which
 already is a Git project with related configurations.
