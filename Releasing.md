@@ -49,7 +49,7 @@ vsce package
 Go to [Releases](https://github.com/wdhongtw/vscode-gpg-indicator/releases) page on GitHub,
 Create a new release on the new tag, and publish the new package.
 
-- Set release title to "Version <version>".
+- Set release title to `Version <version>`.
 - Add some description if applicable (e.g. from changelog).
 - Select the new package file (`.vsix`) to upload
 - Mark This is a pre-release if we are still on `0.x.x`
