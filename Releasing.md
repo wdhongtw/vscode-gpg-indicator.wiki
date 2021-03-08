@@ -12,10 +12,11 @@ Create a commit named `Bump version and update changelog` on `master` branch.
 git commit -m "Bump version and update changelog"
 ```
 
-Create an annotation tag on that commit.
+Create an annotation tag on that commit and push tag.
 
 ```shell
 git tag -s "v<version>" -m "Version <version>"
+git push --tags
 ```
 
 ## Publish
