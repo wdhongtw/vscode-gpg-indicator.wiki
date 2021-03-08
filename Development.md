@@ -50,3 +50,13 @@ as extension development host. In that VS Code instance, open a project which
 already is a Git project with related configurations.
 
 Now we should be able to play around with this extension.
+
+---
+
+## Adding Dependency NPM package
+
+We don't use bundle tool to release extension currently.
+So for each runtime dependency, we need to add a record of `node_modules/<package-name>` manually.
+
+See [Bundling Extensions](https://code.visualstudio.com/api/working-with-extensions/bundling-extension)
+for more information.
