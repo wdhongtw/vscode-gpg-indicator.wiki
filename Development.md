@@ -53,7 +53,7 @@ Now we should be able to play around with this extension.
 
 ---
 
-## Adding Dependency NPM package
+## Adding NPM Dependency
 
 We don't use bundle tool to release extension currently.
 So for each runtime dependency, we need to add a record of `node_modules/<package-name>` manually.
