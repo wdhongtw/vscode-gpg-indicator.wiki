@@ -39,6 +39,9 @@ vsce publish
 See <https://code.visualstudio.com/api/working-with-extensions/publishing-extension>
 if any problem happens.
 
+Or goto <https://marketplace.visualstudio.com/manage/publishers/wdhongtw> to publish
+new version with the web UI.
+
 Now, Generate new package file.
 
 ```shell
