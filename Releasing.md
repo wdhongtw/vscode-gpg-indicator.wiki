@@ -56,3 +56,5 @@ Create a new release on the new tag, and publish the new package.
 - Add some description if applicable (e.g. from changelog).
 - Select the new package file (`.vsix`) to upload
 - Mark This is a pre-release if we are still on `0.x.x`
+
+For Open VSX releasing, see <https://github.com/eclipse/openvsx/wiki/Publishing-Extensions> for more details.
