@@ -27,7 +27,7 @@ Here is a sample debugging file
             ],
             "request": "launch",
             "runtimeExecutable": "${execPath}",
-            "type": "pwa-extensionHost"
+            "type": "extensionHost"
         }
     ]
 }
