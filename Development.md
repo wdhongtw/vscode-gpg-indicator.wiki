@@ -23,7 +23,7 @@ Here is a sample debugging file
             ],
             "name": "Launch Extension",
             "outFiles": [
-                "${workspaceFolder}/out/**/*.js"
+                "${workspaceFolder}/dist/**/*.js"
             ],
             "request": "launch",
             "runtimeExecutable": "${execPath}",
