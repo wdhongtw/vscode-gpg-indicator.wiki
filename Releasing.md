@@ -23,17 +23,11 @@ git push --tags
 
 Here we will both publish onto marketplace and create a GitHub release.
 
-Install `vsce` if it's not installed yet.
-
-```shell
-npm install vsce
-```
-
 Login into Visual Studio Marketplace and publish the package
 
 ```shell
-vsce login wdhongtw
-vsce publish
+npx vsce login wdhongtw
+npx vsce publish
 ```
 
 See <https://code.visualstudio.com/api/working-with-extensions/publishing-extension>
@@ -46,7 +40,7 @@ Now, Generate new package file.
 
 ```shell
 # This command should generate a .vsix file
-vsce package
+npx vsce package
 ```
 
 Go to [Releases](https://github.com/wdhongtw/vscode-gpg-indicator/releases) page on GitHub,
